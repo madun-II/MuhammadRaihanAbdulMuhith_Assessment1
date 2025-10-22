@@ -4,7 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\SensorController;
 
 Route::get('/form', [SensorController::class, 'form']);
-Route::post('/hasilSensor', [SensorController::class, 'hasilSensor']);
+Route::post('/hasilSensor', [SensorController::class, 'prosesData']);
 
 Route::get('/', function () {
     return view('welcome');

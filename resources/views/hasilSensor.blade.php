@@ -21,6 +21,6 @@
     </table>
 
     <br>
-    <a href="/form">← Kembali ke Form</a>
+    <a href="/form">Kembali ke Form</a>
 </body>
 </html>
